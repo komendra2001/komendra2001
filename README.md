@@ -4,11 +4,10 @@
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
+- 🔭 I’m currently working on DIY Pen Digitizer
 - 🌱 I’m currently learning Python
 - 👯 I’m looking to collaborate on open-source projects
-- 🤔 I’m looking for help with programming skill
+- 🤔 I’m looking for help with my programming skill
 - 💬 Ask me about resources to learn
-- 📫 How to reach me: 
+- 📫 How to reach me: komendra2001 
 - 😄 Pronouns: he/his
-- ⚡ Fun fact: ...
