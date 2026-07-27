@@ -5,7 +5,7 @@
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on DIY Pen Digitizer
-- 🌱 I’m currently learning Python
+- 🌱 I’m currently solving Python programming problems
 - 👯 I’m looking to collaborate on open-source projects
 - 🤔 I’m looking for help with my programming skill
 - 💬 Ask me about resources to learn
